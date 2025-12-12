@@ -1,0 +1,33 @@
+# FAB Financial Analysis Agent - Requirements
+# For local installation: pip install -r requirements.txt
+
+# Core LLM Frameworks
+langchain>=0.2.0
+langgraph>=0.2.0
+langchain-openai>=0.1.0
+langchain-anthropic>=0.1.0
+langchain-community>=0.2.0
+
+# LLM APIs
+openai>=1.0.0
+anthropic>=0.75.0
+
+# Vector Database
+chromadb>=0.4.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Validation & Configuration
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# Tokenization
+tiktoken>=0.5.0
+
+# CLI Interface
+rich>=13.0.0
+
+# Optional: For sentence-transformers embeddings (requires PyTorch)
+# sentence-transformers>=2.2.0
